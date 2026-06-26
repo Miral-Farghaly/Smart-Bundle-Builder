@@ -1,0 +1,122 @@
+{
+  "parts": [
+    {
+      "id": "cpu-1",
+      "name": "Intel Core i5",
+      "price": 250,
+      "category": "CPU",
+      "incompatibleWith": [
+        "mobo-2"
+      ]
+    },
+    {
+      "id": "cpu-2",
+      "name": "AMD Ryzen 5",
+      "price": 220,
+      "category": "CPU",
+      "incompatibleWith": [
+        "mobo-1"
+      ]
+    },
+    {
+      "id": "mobo-1",
+      "name": "Intel Motherboard",
+      "price": 150,
+      "category": "Motherboard",
+      "incompatibleWith": [
+        "cpu-2"
+      ]
+    },
+    {
+      "id": "mobo-2",
+      "name": "AMD Motherboard",
+      "price": 140,
+      "category": "Motherboard",
+      "incompatibleWith": [
+        "cpu-1"
+      ]
+    },
+    {
+      "id": "ram-1",
+      "name": "16GB DDR4 RAM",
+      "price": 80,
+      "category": "RAM",
+      "incompatibleWith": []
+    },
+    {
+      "id": "gpu-1",
+      "name": "Nvidia RTX 4060",
+      "price": 300,
+      "category": "GPU",
+      "incompatibleWith": []
+    },
+    {
+      "id": "gpu-2",
+      "name": "AMD RX 7600",
+      "price": 270,
+      "category": "GPU",
+      "incompatibleWith": []
+    },
+    {
+      "id": "storage-1",
+      "name": "Samsung 1TB SSD",
+      "price": 90,
+      "category": "Storage",
+      "incompatibleWith": []
+    },
+    {
+      "id": "storage-2",
+      "name": "Seagate 2TB HDD",
+      "price": 60,
+      "category": "Storage",
+      "incompatibleWith": []
+    }
+  ],
+  "builds": [
+    {
+      "id": "1",
+      "selectedParts": {
+        "CPU": {
+          "id": "cpu-2",
+          "name": "AMD Ryzen 5",
+          "price": 220,
+          "category": "CPU",
+          "incompatibleWith": [
+            "mobo-1"
+          ]
+        },
+        "Motherboard": {
+          "id": "mobo-2",
+          "name": "AMD Motherboard",
+          "price": 140,
+          "category": "Motherboard",
+          "incompatibleWith": [
+            "cpu-1"
+          ]
+        },
+        "RAM": {
+          "id": "ram-1",
+          "name": "16GB DDR4 RAM",
+          "price": 80,
+          "category": "RAM",
+          "incompatibleWith": []
+        },
+        "GPU": {
+          "id": "gpu-1",
+          "name": "Nvidia RTX 4060",
+          "price": 300,
+          "category": "GPU",
+          "incompatibleWith": []
+        },
+        "Storage": {
+          "id": "storage-1",
+          "name": "Samsung 1TB SSD",
+          "price": 90,
+          "category": "Storage",
+          "incompatibleWith": []
+        }
+      }
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
