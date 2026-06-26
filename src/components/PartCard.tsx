@@ -26,7 +26,6 @@ export default function PartCard({
     selectPart(part)
   }
 
-  // background color based on state
   const getBg = () => {
     if (isSelected) return '#aebff5'
     if (isDisabled) return 'var(--color-background-secondary)'
@@ -62,7 +61,6 @@ export default function PartCard({
         transition: 'all 0.2s',
       }}
     >
-      {/* left side — radio + name */}
       <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
         <div style={{
           width: 16,
@@ -77,7 +75,6 @@ export default function PartCard({
         </Text>
       </div>
 
-      {/* right side — tags + price */}
       <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
         {isSelected && <Tag color="blue">selected</Tag>}
         {isIncompatible && <Tag color="red">incompatible</Tag>}

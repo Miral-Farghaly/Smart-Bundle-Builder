@@ -20,7 +20,6 @@ export default function BuildSummary() {
   const percentUsed = Math.round((totalSpent / BUDGET) * 100)
   const remaining = BUDGET - totalSpent
 
-  // progress bar color based on budget used
   const getProgressColor = () => {
     if (percentUsed >= 100) return '#e21d1d'
     if (percentUsed >= 80) return '#ee9208'
@@ -30,7 +29,6 @@ export default function BuildSummary() {
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
 
-      {/* ── budget card ── */}
       <Card>
         <Title level={5} style={{ marginBottom: 12 }}>Budget</Title>
 
@@ -59,7 +57,6 @@ export default function BuildSummary() {
         </div>
       </Card>
 
-      {/* ── build summary card ── */}
       <Card id="build-summary-export">
         <Title level={5} style={{ marginBottom: 12 }}>Your build</Title>
 
@@ -100,7 +97,6 @@ export default function BuildSummary() {
         )}
       </Card>
 
-      {/* ── undo / redo card ── */}
       <Card>
         <Title level={5} style={{ marginBottom: 12 }}>History</Title>
         <div style={{ display: 'flex', gap: 8 }}>
@@ -125,7 +121,6 @@ export default function BuildSummary() {
         </div>
       </Card>
 
-      {/* ── export pdf ── */}
       <ExportPDF />
 
     </div>

@@ -10,17 +10,14 @@ const BUDGET = 1000
 export default function PartsList() {
   const { parts, selectedParts } = useBundleStore()
 
-  // calculate total spent
   const totalSpent = Object.values(selectedParts).reduce(
     (sum, part) => sum + part.price, 0
   )
 
-  // get all incompatible ids based on current selections
   const incompatibleIds = Object.values(selectedParts).flatMap(
     (part) => part.incompatibleWith
   )
 
-  // group parts by category
   const grouped = parts.reduce((acc, part) => {
     if (!acc[part.category]) acc[part.category] = []
     acc[part.category].push(part)
@@ -58,7 +55,6 @@ export default function PartsList() {
         </Card>
       ))}
 
-      {/* over budget warning */}
       {totalSpent > BUDGET && (
         <Alert
           type="warning"
