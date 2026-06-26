@@ -7,6 +7,7 @@
 - Zustand (state management)
 - Ant Design
 - JSON Server (mock API)
+- html2canvas + jsPDF
 
 ---
 
@@ -24,6 +25,7 @@ npm run server
 ```
 http://localhost:3001/
 ```
+Available endpoints: /parts  &   /builds/1
 
 ### 3. Start the development server
 
@@ -76,5 +78,5 @@ both implemented using Technology: Zustand
 - Undo and Redo functionality using **Zustand**.
 - Responsive user interface built with **Ant Design**.
 - Light and dark theme support using **Ant Design**.
-- Export the current bundle as a **PDF**.
+- Export the current bundle as a PDF by **html2canvas + jsPDF**.
 ---
