@@ -75,47 +75,7 @@
   "builds": [
     {
       "id": "1",
-      "selectedParts": {
-        "CPU": {
-          "id": "cpu-2",
-          "name": "AMD Ryzen 5",
-          "price": 220,
-          "category": "CPU",
-          "incompatibleWith": [
-            "mobo-1"
-          ]
-        },
-        "Motherboard": {
-          "id": "mobo-2",
-          "name": "AMD Motherboard",
-          "price": 140,
-          "category": "Motherboard",
-          "incompatibleWith": [
-            "cpu-1"
-          ]
-        },
-        "RAM": {
-          "id": "ram-1",
-          "name": "16GB DDR4 RAM",
-          "price": 80,
-          "category": "RAM",
-          "incompatibleWith": []
-        },
-        "GPU": {
-          "id": "gpu-1",
-          "name": "Nvidia RTX 4060",
-          "price": 300,
-          "category": "GPU",
-          "incompatibleWith": []
-        },
-        "Storage": {
-          "id": "storage-1",
-          "name": "Samsung 1TB SSD",
-          "price": 90,
-          "category": "Storage",
-          "incompatibleWith": []
-        }
-      }
+      "selectedParts": {}
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

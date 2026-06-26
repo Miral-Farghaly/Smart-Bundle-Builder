@@ -11,7 +11,6 @@ const { Title } = Typography
 export default function App() {
   const { isDarkMode, toggleTheme, fetchParts, fetchBuild } = useBundleStore()
 
-  // fetch parts and saved build when app loads
   useEffect(() => {
     fetchParts()
     fetchBuild()
@@ -29,7 +28,6 @@ export default function App() {
     >
       <Layout style={{ minHeight: '100vh' }}>
 
-        {/* ── header ── */}
         <Header style={{
           display: 'flex',
           alignItems: 'center',
@@ -53,7 +51,7 @@ export default function App() {
           </div>
         </Header>
 
-        {/* ── main content ── */}
+
         <Content style={{ padding: '24px', maxWidth: 1200, margin: '0 auto', width: '100%' }}>
           <div
           className="bundle-grid"

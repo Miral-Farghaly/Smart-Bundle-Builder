@@ -8,7 +8,6 @@ body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
-/* smooth transitions when switching dark/light mode */
 .ant-layout {
   transition: background 0.3s;
 }

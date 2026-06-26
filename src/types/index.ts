@@ -6,11 +6,14 @@ export interface Part {
   incompatibleWith: string[]
 }
 
+
+////////////
 export interface Build {
   id: number
   selectedParts: Record<string, Part>
 }
 
+/////////////////
 export interface BundleState {
   parts: Part[]
   selectedParts: Record<string, Part>

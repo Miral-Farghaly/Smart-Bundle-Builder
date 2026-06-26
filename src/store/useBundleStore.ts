@@ -5,21 +5,18 @@ const API = 'http://localhost:3001'
 
 export const useBundleStore = create<BundleState>((set, get) => ({
 
-  // ── data ──────────────────────────────────────────
   parts: [],
   selectedParts: {},
   past: [],
   future: [],
   isDarkMode: false,
 
-  // ── fetch parts from json-server ──────────────────
   fetchParts: async () => {
     const res = await fetch(`${API}/parts`)
     const data: Part[] = await res.json()
     set({ parts: data })
   },
 
-  // ── fetch saved build from json-server ────────────
   fetchBuild: async () => {
     const res = await fetch(`${API}/builds/1`)
     const data = await res.json()
@@ -28,27 +25,22 @@ export const useBundleStore = create<BundleState>((set, get) => ({
     }
   },
 
-  // ── select or deselect a part ─────────────────────
   selectPart: (part: Part) => {
     const { selectedParts, past } = get()
     const current = { ...selectedParts }
 
-    // if already selected → deselect it
-    // if not selected → select it (replacing any other part in same category)
     if (current[part.category]?.id === part.id) {
       delete current[part.category]
     } else {
       current[part.category] = part
     }
 
-    // save current state to past before updating
     set({
       past: [...past, selectedParts],
       selectedParts: current,
-      future: [],  // clear future on new action
+      future: [],    //didnt maintaim change after the lastundo
     })
 
-    // save to json-server
     fetch(`${API}/builds/1`, {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json' },
@@ -56,7 +48,6 @@ export const useBundleStore = create<BundleState>((set, get) => ({
     })
   },
 
-  // ── undo ──────────────────────────────────────────
   undo: () => {
     const { past, selectedParts, future } = get()
     if (past.length === 0) return
@@ -70,7 +61,6 @@ export const useBundleStore = create<BundleState>((set, get) => ({
       future: [selectedParts, ...future],
     })
 
-    // save undone state to json-server
     fetch(`${API}/builds/1`, {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json' },
@@ -78,7 +68,6 @@ export const useBundleStore = create<BundleState>((set, get) => ({
     })
   },
 
-  // ── redo ──────────────────────────────────────────
   redo: () => {
     const { past, selectedParts, future } = get()
     if (future.length === 0) return
@@ -92,7 +81,6 @@ export const useBundleStore = create<BundleState>((set, get) => ({
       future: newFuture,
     })
 
-    // save redone state to json-server
     fetch(`${API}/builds/1`, {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json' },
@@ -100,7 +88,6 @@ export const useBundleStore = create<BundleState>((set, get) => ({
     })
   },
 
-  // ── dark/light mode toggle ─────────────────────────
   toggleTheme: () => {
     set((state) => ({ isDarkMode: !state.isDarkMode }))
   },
