@@ -37,7 +37,7 @@ export default function App() {
           top: 0,
           zIndex: 100,
         }}>
-          <Title level={2} style={{ color: 'yellow', margin: 0 }}>
+          <Title level={3} style={{ color: 'yellow', margin: 0 }}>
             🖥️ Smart Bundle Builder
           </Title>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -60,6 +60,7 @@ export default function App() {
             gridTemplateColumns: 'minmax(0, 1fr) 320px',
             gap: 24,
             alignItems: 'start',
+            
           }}>
             <PartsList />
             <BuildSummary />
