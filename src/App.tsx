@@ -22,7 +22,6 @@ export default function App() {
         algorithm: isDarkMode ? theme.darkAlgorithm : theme.defaultAlgorithm,
         token: {
           colorPrimary: '#850567',
-          borderRadius: 8,
         },
       }}
     >
@@ -32,12 +31,12 @@ export default function App() {
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
-          padding: '0 24px',
           position: 'sticky',
           top: 0,
           zIndex: 100,
         }}>
-          <Title level={3} style={{ color: 'yellow', margin: 0 }}>
+          
+          <Title level={3} style={{ color: 'yellow' }}>
             🖥️ Smart Bundle Builder
           </Title>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -45,7 +44,6 @@ export default function App() {
             <Switch
               checked={isDarkMode}
               onChange={toggleTheme}
-              aria-label="Toggle dark mode"
             />
             <BulbFilled style={{ color: 'yellow' }} />
           </div>

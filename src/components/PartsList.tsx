@@ -55,13 +55,7 @@ export default function PartsList() {
         </Card>
       ))}
 
-      {totalSpent > BUDGET && (
-        <Alert
-          type="warning"
-          showIcon
-          message="You have exceeded the $1000 budget!"
-        />
-      )}
+     
 
     </div>
   )

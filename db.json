@@ -76,27 +76,13 @@
     {
       "id": "1",
       "selectedParts": {
-        "RAM": {
-          "id": "ram-1",
-          "name": "16GB DDR4 RAM",
-          "price": 80,
-          "category": "RAM",
-          "incompatibleWith": []
-        },
-        "GPU": {
-          "id": "gpu-1",
-          "name": "Nvidia RTX 4060",
-          "price": 300,
-          "category": "GPU",
-          "incompatibleWith": []
-        },
-        "Motherboard": {
-          "id": "mobo-1",
-          "name": "Intel Motherboard",
-          "price": 150,
-          "category": "Motherboard",
+        "CPU": {
+          "id": "cpu-2",
+          "name": "AMD Ryzen 5",
+          "price": 220,
+          "category": "CPU",
           "incompatibleWith": [
-            "cpu-2"
+            "mobo-1"
           ]
         }
       }

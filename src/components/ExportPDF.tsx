@@ -22,7 +22,7 @@ export default function ExportPDF() {
     })
 
     pdf.addImage(imgData, 'PNG', 0, 0, canvas.width / 2, canvas.height / 2)
-    pdf.save('my-bundle.pdf')
+    pdf.save('mybundle.pdf')
   }
 
   return (

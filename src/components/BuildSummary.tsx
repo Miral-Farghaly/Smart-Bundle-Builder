@@ -30,7 +30,7 @@ export default function BuildSummary() {
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
 
       <Card>
-        <Title level={5} style={{ marginBottom: 12 }}>Budget</Title>
+        <Title level={4} style={{ marginBottom: 12 }}>Budget</Title>
 
         <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 4 }}>
           <Text strong style={{ fontSize: 22 }}>${totalSpent}</Text>
